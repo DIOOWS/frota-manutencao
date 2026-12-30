@@ -94,6 +94,7 @@ from models.usuario import Usuario
 from models.cliente import Cliente
 from models.evidencia_frota import EvidenciaRegistro, EvidenciaCampoPai, EvidenciaCampoFilho, EvidenciaImagem, EvidenciaLinkPublico
 from models.manutencao import Manutencao
+from routes.facility_integration import facility_integration_bp
 from models.afericao_termometro import AfericaoTermometro
 from models.lancamento_financeiro import LancamentoFinanceiro
 from models.fechamento_mensal import FechamentoMensal
@@ -232,6 +233,7 @@ from routes.evidencias_frota import evidencias_frota_bp
 app.register_blueprint(painel_tv_bp)
 app.register_blueprint(dashboard_bp)
 app.register_blueprint(manutencao_bp)
+app.register_blueprint(facility_integration_bp)
 app.register_blueprint(auth_bp)
 app.register_blueprint(cliente_bp)
 app.register_blueprint(admin_bp)
